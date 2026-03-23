@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netflix Birthday Page</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<!-- PHOTO MESSAGE POPUP -->
+<div id="photo-modal" class="modal hidden">
+  <div class="modal-content">
+
+    <span id="close-modal" class="close">&times;</span>
+
+    <img id="modal-img" src="" alt="photo" />
+
+    <p id="modal-message" class="modal-text"></p>
+
+  </div>
+</div>
+<body>
+  <div id="profile-screen" class="screen">
+    <div class="logo">NETFLIX</div>
+    <h1>Who's watching?</h1>
+    <div class="profiles-grid" id="profiles-grid"></div>
+  </div>
+
+  <div id="home-screen" class="hidden">
+    <nav class="navbar">
+      <div class="nav-left">
+        <div class="logo small">NETFLIX</div>
+        <div class="nav-links">
+          <span>Home</span>
+          <span>Shows</span>
+          <span>Movies</span>
+          <span>My List</span>
+        </div>
+      </div>
+      <button id="switch-profile">Switch Profile</button>
+    </nav>
+
+    <section id="hero-section" class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1 id="hero-title"></h1>
+        <p id="hero-description"></p>
+        <div class="hero-buttons">
+          <button id="play-btn" class="play-btn">▶ Play</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <h2>Gallery</h2>
+      <div class="thumb-row" id="thumb-row"></div>
+    </section>
+  </div>
+
+  <div id="video-modal" class="video-modal hidden">
+    <div class="video-box">
+      <button id="close-video" class="close-video">✕</button>
+      <video id="member-video" controls autoplay playsinline>
+        Your browser does not support video.
+      </video>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
